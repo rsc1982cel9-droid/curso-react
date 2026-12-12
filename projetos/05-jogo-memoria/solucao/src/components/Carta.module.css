@@ -1,0 +1,38 @@
+.carta {
+  aspect-ratio: 1;
+  padding: 0;
+  border: none;
+  background: transparent;
+  perspective: 600px;
+}
+.interno {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.4s;
+  transform-style: preserve-3d;
+}
+.aberta .interno { transform: rotateY(180deg); }
+.verso,
+.frente {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  backface-visibility: hidden;
+  font-size: clamp(1.6rem, 7vw, 2.6rem);
+}
+.verso {
+  background: linear-gradient(135deg, #0e7490, #6d28d9);
+  color: rgb(255 255 255 / 0.6);
+  font-weight: 800;
+}
+.frente {
+  transform: rotateY(180deg);
+  background: var(--cartao);
+  border: 2px solid var(--borda);
+}
+.encontrada .frente { border-color: var(--ok); }
+.carta:hover:not(:disabled) .verso { filter: brightness(1.15); }

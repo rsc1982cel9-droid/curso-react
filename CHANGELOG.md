@@ -2,6 +2,13 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.6.0] — 2026-12-12
+
+### Adicionado
+- Playground de React ao vivo no site: escreva componentes com JSX/TypeScript e veja o resultado.
+- Módulo 05 — React: fundamentos: 6 aulas (JSX e componentes, props, useState e eventos, listas e condicionais, formulários e arrays, estilos e organização), quiz.
+- Projeto 05 — Jogo da memória em React + TypeScript (início e solução com recorde).
+
 ## [0.5.0] — 2026-12-12
 
 ### Adicionado
