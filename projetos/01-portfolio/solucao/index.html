@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ana Souza — Portfólio</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <header class="topo">
+    <a href="#" class="logo">Ana<span>.dev</span></a>
+    <nav class="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre" class="sobre container">
+      <img class="foto" src="https://picsum.photos/seed/ana/300" alt="Foto de Ana Souza" />
+      <div>
+        <p class="ola">Olá, eu sou</p>
+        <h1>Ana Souza</h1>
+        <p class="cargo">Desenvolvedora front-end em formação</p>
+        <p>Estou aprendendo a construir aplicações web modernas com React, TypeScript e Node.js. Gosto de interfaces bonitas, código organizado e de aprender algo novo todo dia.</p>
+        <a class="botao" href="#contato">Fale comigo</a>
+      </div>
+    </section>
+
+    <section id="habilidades" class="container">
+      <h2>Habilidades</h2>
+      <ul class="tags">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Flexbox</li>
+        <li>Grid</li>
+        <li>Git</li>
+        <li>JavaScript</li>
+        <li>TypeScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+      </ul>
+    </section>
+
+    <section id="projetos" class="container">
+      <h2>Projetos</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="https://picsum.photos/seed/repo/600/340" alt="" />
+          <div class="card-corpo">
+            <h3>Primeiro repositório</h3>
+            <p>Meu ponto de partida: ambiente configurado, Git e primeiro script em Node.js.</p>
+            <a href="#">Ver projeto →</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/landing/600/340" alt="" />
+          <div class="card-corpo">
+            <h3>Landing page</h3>
+            <p>Página de produto responsiva com variáveis CSS, Flexbox e Grid.</p>
+            <a href="#">Ver projeto →</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/portfolio/600/340" alt="" />
+          <div class="card-corpo">
+            <h3>Este portfólio</h3>
+            <p>HTML semântico e CSS mobile-first, publicado no GitHub Pages.</p>
+            <a href="#">Ver projeto →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="container">
+      <h2>Contato</h2>
+      <form class="form">
+        <div class="campo">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" required />
+        </div>
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="campo campo-inteiro">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+        </div>
+        <button class="botao" type="submit">Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <nav>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+    <p>© 2026 Ana Souza</p>
+  </footer>
+</body>
+</html>

@@ -2,6 +2,12 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.2.0] — 2026-12-12
+
+### Adicionado
+- Módulo 01 — HTML e CSS: 8 aulas (estrutura, semântica, formulários, CSS, box model, Flexbox, Grid, responsivo), quiz e desafio de landing page.
+- Projeto 01 — Portfólio pessoal responsivo: código inicial com TODOs e solução.
+
 ## [0.1.0] — 2026-12-12
 
 ### Adicionado

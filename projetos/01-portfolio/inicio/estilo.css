@@ -1,0 +1,32 @@
+/* TODO: escolha suas cores e fontes aqui */
+:root {
+  --cor-primaria: #7c3aed;
+  --cor-fundo: #0f172a;
+  --cor-superficie: #1e293b;
+  --cor-texto: #e2e8f0;
+  --raio: 14px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+
+/* TODO: header com display: flex, justify-content: space-between e align-items: center */
+
+/* TODO: .tags com display: flex, flex-wrap: wrap e gap */
+
+/* TODO: .cards com display: grid e repeat(auto-fill, minmax(250px, 1fr)) */
+
+/* TODO: .card com fundo, padding, border-radius e um efeito :hover (transform: translateY(-4px)) */
+
+/* TODO: formulário com campos ocupando 100% da largura */
+
+/* TODO: @media (min-width: 768px) { ... } para ajustar o layout no desktop */
