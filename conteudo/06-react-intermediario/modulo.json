@@ -1,3 +1,38 @@
-{ "titulo": "React intermediário", "icone": "🧭", "cor": "#06b6d4",
+{
+  "titulo": "React intermediário",
+  "icone": "🧭",
+  "cor": "#06b6d4",
   "resumo": "Efeitos, hooks próprios, Context, rotas e formulários validados.",
-  "projeto": { "titulo": "Catálogo de filmes com rotas e favoritos" } }
+  "objetivos": [
+    "Buscar dados com useEffect tratando carregando, erro e cancelamento",
+    "Criar hooks próprios (useLocalStorage, useFetch, useDebounce) e usar useRef",
+    "Compartilhar estado global com Context",
+    "Criar apps com várias páginas usando React Router",
+    "Fazer formulários validados com React Hook Form e Zod"
+  ],
+  "quiz": [
+    { "p": "Com array de dependências vazio [], o useEffect roda:", "o": ["A cada render", "Uma vez, quando o componente aparece", "Nunca", "Só quando sai da tela"], "c": 1, "e": "Em desenvolvimento, com StrictMode, ele roda duas vezes de propósito — por isso a limpeza importa." },
+    { "p": "Para que serve a função retornada dentro do useEffect?", "o": ["Retornar o JSX", "Limpar: cancelar fetch, timers, listeners", "Definir as dependências", "Nada, é opcional e inútil"], "c": 1, "e": "Ela roda antes do próximo efeito e quando o componente sai da tela." },
+    { "p": "O que caracteriza um custom hook?", "o": ["Ser uma classe", "Ser uma função que começa com use e usa outros hooks", "Estar em node_modules", "Retornar JSX"], "c": 1, "e": "É só uma função para reaproveitar lógica com estado entre componentes." },
+    { "p": "Qual problema o Context resolve?", "o": ["Deixar o app mais rápido", "Passar dados por muitos níveis sem prop drilling", "Buscar dados de APIs", "Validar formulários"], "c": 1, "e": "Qualquer componente dentro do Provider acessa o valor com useContext." },
+    { "p": "Na rota path=\"serie/:id\", como ler o id?", "o": ["props.id", "useParams()", "useSearchParams()", "window.id"], "c": 1, "e": "useParams devolve os parâmetros da URL — sempre como string." },
+    { "p": "Qual a vantagem de z.infer<typeof schema>?", "o": ["Valida no servidor", "Gera o tipo TypeScript a partir das regras, sem duplicar", "Deixa o form mais bonito", "Substitui o useForm"], "c": 1, "e": "As regras e o tipo ficam sempre sincronizados." }
+  ],
+  "projeto": {
+    "titulo": "Maratona: catálogo de séries",
+    "subtitulo": "App com rotas, busca na URL, favoritos globais e avaliações validadas",
+    "tags": ["React Router", "Context", "Custom hooks", "React Hook Form", "Zod", "Tailwind"],
+    "pasta": "projetos/06-catalogo-series",
+    "requisitos": [
+      "Rotas: início (/), detalhes (/serie/:id), favoritos (/favoritos) e página 404",
+      "Layout com menu (NavLink destacando a página atual) e Outlet",
+      "Busca com debounce, guardada na URL (?q=...) — o link pode ser compartilhado",
+      "Estados de carregando, erro e 'nada encontrado' em todas as telas com dados",
+      "Hook useFetch genérico e tipado",
+      "Favoritos em Context + useLocalStorage, com contador no menu",
+      "Página de detalhes com imagem, gêneros, nota e resumo",
+      "Formulário de avaliação (nota 1–10 e comentário) com React Hook Form + Zod",
+      "Estilizado com Tailwind e responsivo"
+    ]
+  }
+}
