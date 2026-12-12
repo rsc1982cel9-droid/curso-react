@@ -2,6 +2,12 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.10.0] — 2026-12-12
+
+### Adicionado
+- Módulo 09 — React avançado: 5 aulas (useReducer e Zustand, performance, padrões de componentes, acessibilidade, testes com Vitest e Testing Library), quiz.
+- Projeto 09 — Full stack avançado: store Zustand com persist, React.memo, lazy/Suspense, Error Boundary e 15 testes automatizados.
+
 ## [0.9.0] — 2026-12-12
 
 ### Adicionado
