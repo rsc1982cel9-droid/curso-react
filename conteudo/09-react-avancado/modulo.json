@@ -1,3 +1,39 @@
-{ "titulo": "React avançado", "icone": "🧪", "cor": "#ec4899",
+{
+  "titulo": "React avançado",
+  "icone": "🧪",
+  "cor": "#ec4899",
   "resumo": "Estado global, performance, padrões de componentes, acessibilidade e testes automatizados.",
-  "projeto": { "titulo": "Evoluir o full stack: estado global e testes" } }
+  "objetivos": [
+    "Escolher entre useState, useReducer, Context e Zustand para cada tipo de estado",
+    "Medir antes de otimizar e usar memo, useMemo, useCallback e lazy quando fizer diferença",
+    "Criar componentes flexíveis com children, composição e componentes compostos",
+    "Deixar a interface acessível para teclado e leitores de tela",
+    "Escrever testes de funções, stores e componentes com Vitest e Testing Library"
+  ],
+  "quiz": [
+    { "p": "Quando o useReducer vale mais a pena que vários useState?", "o": ["Sempre", "Quando o estado tem várias partes que mudam juntas por ações", "Só com TypeScript", "Quando há uma única variável booleana"], "c": 1, "e": "Ele centraliza as regras de mudança em uma função pura e fácil de testar." },
+    { "p": "Qual é a vantagem do Zustand em relação ao Context para estado global?", "o": ["Ele roda no servidor", "Componentes só renderizam de novo quando a parte que eles leem muda", "Ele substitui o TanStack Query", "Não precisa instalar"], "c": 1, "e": "Com seletores (useStore(s => s.filtro)), cada componente assina só o que usa." },
+    { "p": "O que React.memo faz?", "o": ["Guarda dados no localStorage", "Pula a renderização do componente se as props não mudaram", "Deixa o componente assíncrono", "Cria um cache de requisições"], "c": 1, "e": "Por isso funções passadas como props costumam precisar de useCallback." },
+    { "p": "Qual é a forma mais acessível de criar um botão clicável?", "o": ["<div onClick>", "<span role=\"button\">", "<button type=\"button\">", "<a> sem href"], "c": 2, "e": "O <button> já vem com foco, Enter/Espaço e o papel certo para leitores de tela." },
+    { "p": "Na Testing Library, qual consulta é a preferida para achar um botão?", "o": ["getByTestId", "querySelector('.btn')", "getByRole('button', { name: 'Salvar' })", "getByClassName"], "c": 2, "e": "Buscar pelo papel e nome testa o app do jeito que a pessoa usuária (e o leitor de tela) enxerga." }
+  ],
+  "projeto": {
+    "titulo": "Evoluir o full stack: estado global e testes",
+    "subtitulo": "O gerenciador de tarefas com Zustand, filtros, code splitting, acessibilidade e testes",
+    "tags": ["Zustand", "React.memo", "lazy/Suspense", "Error Boundary", "Vitest", "Testing Library"],
+    "pasta": "projetos/09-avancado",
+    "requisitos": [
+      "Partir do projeto 08 (mesma API do módulo 07)",
+      "Filtro (todas, pendentes, feitas) e ordem guardados em uma store Zustand com persist",
+      "Funções puras de filtrar, ordenar e contar em utils/, separadas dos componentes",
+      "ItemTarefa com React.memo e callbacks estáveis com useCallback",
+      "Páginas carregadas com lazy + Suspense (veja os arquivos separados no build)",
+      "Error Boundary com tela amigável e botão 'tentar de novo'",
+      "Botões de filtro com aria-pressed e checkbox com label acessível",
+      "Testes das funções puras e da store",
+      "Teste de componente do ItemTarefa (marcar e excluir)",
+      "Teste da tela de login com a API simulada (vi.mock)",
+      "npm run test:run e npm run build passando"
+    ]
+  }
+}
