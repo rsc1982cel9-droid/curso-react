@@ -1,3 +1,38 @@
-{ "titulo": "JavaScript no navegador", "icone": "🌐", "cor": "#22c55e",
+{
+  "titulo": "JavaScript no navegador",
+  "icone": "🌐",
+  "cor": "#22c55e",
   "resumo": "Manipule a página com o DOM, reaja a eventos, salve dados e busque informações de APIs.",
-  "projeto": { "titulo": "Lista de tarefas + app de filmes" } }
+  "objetivos": [
+    "Selecionar e alterar elementos da página (DOM)",
+    "Reagir a cliques, digitação e envio de formulários",
+    "Desenhar listas na tela a partir de um array (o jeito React de pensar)",
+    "Salvar dados no navegador com localStorage",
+    "Usar async/await e fetch para buscar dados de APIs"
+  ],
+  "quiz": [
+    { "p": "Qual método seleciona o PRIMEIRO elemento que casa com um seletor CSS?", "o": ["document.getAll()", "document.querySelector()", "document.querySelectorAll()", "document.find()"], "c": 1, "e": "querySelector devolve o primeiro; querySelectorAll devolve todos." },
+    { "p": "Para impedir que um formulário recarregue a página no envio, usamos:", "o": ["event.stop()", "return false no HTML", "event.preventDefault()", "form.cancel()"], "c": 2, "e": "preventDefault() cancela o comportamento padrão do navegador (enviar e recarregar)." },
+    { "p": "Por que usar textContent em vez de innerHTML para mostrar texto digitado pelo usuário?", "o": ["É mais rápido de digitar", "Evita que HTML/scripts maliciosos sejam executados", "innerHTML não funciona com texto", "Não há diferença"], "c": 1, "e": "innerHTML interpreta HTML. Com texto do usuário, isso abre brecha para XSS. textContent trata tudo como texto." },
+    { "p": "localStorage guarda valores como:", "o": ["Qualquer tipo", "Somente strings", "Somente números", "Objetos JSON nativos"], "c": 1, "e": "Só strings. Por isso usamos JSON.stringify para salvar e JSON.parse para ler." },
+    { "p": "O que o await faz?", "o": ["Deixa o código mais rápido", "Espera uma Promise terminar antes de seguir", "Cria uma thread nova", "Repete a função"], "c": 1, "e": "await pausa a função async até a Promise ser resolvida, sem travar a página." },
+    { "p": "Depois de const resp = await fetch(url), como obter os dados em JSON?", "o": ["resp.data", "JSON.parse(resp)", "await resp.json()", "resp.body"], "c": 2, "e": "resp.json() também é assíncrono e devolve os dados já convertidos." }
+  ],
+  "projeto": {
+    "titulo": "Lista de tarefas com DOM e localStorage",
+    "subtitulo": "Seu primeiro app interativo — e a base dos próximos módulos",
+    "tags": ["DOM", "Eventos", "localStorage", "Renderização de listas"],
+    "pasta": "projetos/03-lista-tarefas",
+    "requisitos": [
+      "Formulário para adicionar tarefa (não aceita texto vazio)",
+      "As tarefas ficam em um array de objetos { id, texto, feita } — a tela é desenhada a partir dele",
+      "Clicar na caixa marca/desmarca a tarefa como feita (com texto riscado)",
+      "Botão para excluir cada tarefa",
+      "Filtros: Todas, Pendentes e Feitas",
+      "Contador de tarefas pendentes",
+      "Botão 'Limpar feitas'",
+      "Tarefas salvas no localStorage (continuam lá ao recarregar)",
+      "Visual caprichado e responsivo"
+    ]
+  }
+}
