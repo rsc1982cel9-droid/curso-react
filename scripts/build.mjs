@@ -104,8 +104,9 @@ function blocoCodigo(codigo, lang, arquivo) {
   return `<div class="codigo"><div class="codigo-topo"><span>${esc(nome)}</span><button class="copiar" type="button">Copiar</button></div><pre><code class="lang-${esc(lang)}">${destacar(codigo, lang)}</code></pre></div>`;
 }
 
-function playground(codigo, titulo) {
-  return `<div class="playground"><div class="pg-topo"><span>▶ ${esc(titulo || "Playground — edite e veja o resultado")}</span><button class="pg-reset" type="button">Restaurar</button></div><div class="pg-corpo"><textarea class="pg-editor" spellcheck="false" data-original="${esc(codigo)}">${esc(codigo)}</textarea><div class="pg-saida"><iframe class="pg-frame" sandbox="allow-scripts allow-modals allow-forms" title="Resultado"></iframe><div class="pg-console" hidden></div></div></div></div>`;
+function playground(codigo, titulo, modo = "html") {
+  const padrao = modo === "react" ? "Playground React — edite o componente e veja o resultado" : "Playground — edite e veja o resultado";
+  return `<div class="playground" data-modo="${modo}"><div class="pg-topo"><span>${modo === "react" ? "⚛" : "▶"} ${esc(titulo || padrao)}</span><button class="pg-reset" type="button">Restaurar</button></div><div class="pg-corpo"><textarea class="pg-editor" spellcheck="false" data-original="${esc(codigo)}">${esc(codigo)}</textarea><div class="pg-saida"><iframe class="pg-frame" sandbox="allow-scripts allow-modals allow-forms" title="Resultado"></iframe><div class="pg-console" hidden></div></div></div></div>`;
 }
 
 const INICIO_BLOCO = /^(```|~~~|:::|#{1,4} |> |[-*] |\d+\. |\|)/;
@@ -124,7 +125,9 @@ function md(fonte) {
       i++;
       while (i < L.length && !L[i].startsWith(cerca)) buf.push(L[i++]);
       i++;
-      out.push(lang === "playground" ? playground(buf.join("\n"), extra) : blocoCodigo(buf.join("\n"), lang, extra));
+      if (lang === "playground") out.push(playground(buf.join("\n"), extra));
+      else if (lang === "playground-react") out.push(playground(buf.join("\n"), extra, "react"));
+      else out.push(blocoCodigo(buf.join("\n"), lang, extra));
       continue;
     }
     // blocos especiais :::exercicio  (com :::dica e :::solucao) ... :::fim

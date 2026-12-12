@@ -266,13 +266,31 @@
 
   // console falso dentro do iframe: repassa console.log para a página
   const SHIM = (id) => `<script>(function(){var s=function(t,a){try{parent.postMessage({pg:${id},t:t,a:[].map.call(a,function(x){if(typeof x==="object"&&x!==null){try{return JSON.stringify(x)}catch(e){return String(x)}}return String(x)})},"*")}catch(e){}};["log","info","warn","error"].forEach(function(k){var o=console[k];console[k]=function(){s(k,arguments);o.apply(console,arguments)}});addEventListener("error",function(e){s("error",["Erro: "+e.message])});})();<\/script><style>body{font-family:system-ui,sans-serif}</style>`;
+  // Playground React: compila JSX/TSX no navegador com Babel e carrega o React via esm.sh (precisa de internet)
+  const REACT = (codigo) => `<div id="root"></div>
+<style>#root{font-family:system-ui,sans-serif}</style>
+<script type="importmap">{"imports":{"react":"https://esm.sh/react@19","react/jsx-runtime":"https://esm.sh/react@19/jsx-runtime","react-dom/client":"https://esm.sh/react-dom@19/client?deps=react@19"}}<\/script>
+<script src="https://unpkg.com/@babel/standalone@7/babel.min.js"><\/script>
+<textarea id="fonte" hidden>${esc(codigo)}</textarea>
+<script>
+  if (!window.Babel) { document.getElementById("root").textContent = "Sem internet: o playground React precisa baixar o React e o Babel."; }
+  else {
+    try {
+      var fonte = document.getElementById("fonte").value + '\\nimport { createRoot as __cr } from "react-dom/client";\\n__cr(document.getElementById("root")).render(<App />);';
+      var js = Babel.transform(fonte, { filename: "App.tsx", presets: [["typescript", { isTSX: true, allExtensions: true }], ["react", { runtime: "automatic" }]] }).code;
+      var s = document.createElement("script"); s.type = "module"; s.textContent = js; document.body.appendChild(s);
+    } catch (e) { console.error(e.message.split("\\n")[0]); }
+  }
+<\/script>`;
+
   let pgId = 0;
   function ligarPlaygrounds() {
     $$(".playground", principal).forEach((pg) => {
       const id = ++pgId;
       const ed = $(".pg-editor", pg), fr = $(".pg-frame", pg), cons = $(".pg-console", pg);
       pg.dataset.id = id;
-      const rodar = () => { cons.innerHTML = ""; cons.hidden = true; fr.srcdoc = SHIM(id) + ed.value; };
+      const montar = pg.dataset.modo === "react" ? REACT : (c) => c;
+      const rodar = () => { cons.innerHTML = ""; cons.hidden = true; fr.srcdoc = SHIM(id) + montar(ed.value); };
       let t;
       ed.addEventListener("input", () => { clearTimeout(t); t = setTimeout(rodar, 400); });
       ed.addEventListener("keydown", (e) => {
