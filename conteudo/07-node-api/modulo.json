@@ -1,3 +1,40 @@
-{ "titulo": "Node.js e APIs", "icone": "🟩", "cor": "#84cc16",
+{
+  "titulo": "Node.js e APIs",
+  "icone": "🟩",
+  "cor": "#84cc16",
   "resumo": "Crie seu próprio back-end: API REST com Express, TypeScript, banco de dados e login.",
-  "projeto": { "titulo": "API de tarefas com autenticação" } }
+  "objetivos": [
+    "Usar módulos nativos do Node, npm, scripts e variáveis de ambiente",
+    "Entender HTTP e REST e criar rotas com Express",
+    "Validar entradas com Zod e centralizar erros com middlewares",
+    "Persistir dados com Prisma e SQLite",
+    "Implementar cadastro e login com bcrypt e JWT",
+    "Configurar CORS e organizar uma API profissional"
+  ],
+  "quiz": [
+    { "p": "Qual método e status são os corretos para CRIAR um recurso?", "o": ["GET / 200", "POST / 201", "PUT / 204", "PATCH / 200"], "c": 1, "e": "POST cria e 201 Created é o status de sucesso." },
+    { "p": "Onde ficam segredos como JWT_SECRET?", "o": ["No código, em uma constante", "No .env, fora do Git", "No package.json", "No front-end"], "c": 1, "e": "Versione só um .env.example com valores de mentira." },
+    { "p": "Por que validar o req.body se o front já valida?", "o": ["Não precisa", "Qualquer um pode chamar a API diretamente, sem passar pelo front", "Para ficar mais rápido", "Porque o Express exige"], "c": 1, "e": "A validação do front é conforto para o usuário; a do back é segurança." },
+    { "p": "Como as senhas devem ser guardadas?", "o": ["Em texto puro", "Criptografadas com uma chave no .env", "Como hash (bcrypt)", "Dentro do JWT"], "c": 2, "e": "Hash é irreversível: mesmo com o banco vazado, as senhas ficam protegidas." },
+    { "p": "O que o middleware autenticar faz?", "o": ["Cria usuários", "Lê o token do cabeçalho Authorization, valida e identifica o usuário", "Criptografa as respostas", "Libera o CORS"], "c": 1, "e": "Se o token for inválido, responde 401 e a rota nem executa." },
+    { "p": "Erro de CORS no React, mas a API funciona no REST Client. Onde corrigir?", "o": ["No React", "Na API, liberando a origem do front com cors()", "No navegador", "No banco de dados"], "c": 1, "e": "CORS é uma permissão que o servidor dá para o navegador." }
+  ],
+  "projeto": {
+    "titulo": "API de tarefas com autenticação",
+    "subtitulo": "O back-end completo que o seu React vai usar no módulo 08",
+    "tags": ["Node.js", "Express", "TypeScript", "Zod", "Prisma", "JWT"],
+    "pasta": "projetos/07-api-tarefas",
+    "requisitos": [
+      "Projeto Node + TypeScript rodando com tsx watch e .env",
+      "Models Usuario e Tarefa no Prisma (SQLite), com relação 1:N",
+      "POST /auth/cadastro e POST /auth/login devolvendo { usuario, token }",
+      "Senhas salvas com bcrypt; e-mail único (409 se repetido)",
+      "Middleware autenticar protegendo todas as rotas de /tarefas",
+      "CRUD de tarefas filtrado pelo usuário logado",
+      "GET /tarefas?status=todas|pendentes|feitas",
+      "Validação com Zod e respostas de erro padronizadas (400, 401, 404, 409, 500)",
+      "CORS liberado para o front (localhost:5173)",
+      "Arquivo requisicoes.http testando todas as rotas"
+    ]
+  }
+}
