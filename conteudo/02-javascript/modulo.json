@@ -1,3 +1,37 @@
-{ "titulo": "JavaScript essencial", "icone": "🟨", "cor": "#eab308",
+{
+  "titulo": "JavaScript essencial",
+  "icone": "🟨",
+  "cor": "#eab308",
   "resumo": "Variáveis, funções, arrays e objetos: a linguagem que vai rodar em todo o resto do curso.",
-  "projeto": { "titulo": "Calculadora de gastos no terminal" } }
+  "objetivos": [
+    "Traduzir sua lógica de programação para a sintaxe do JavaScript",
+    "Escrever funções, inclusive arrow functions",
+    "Transformar listas com map, filter, reduce e find",
+    "Trabalhar com objetos, desestruturação e spread",
+    "Separar o código em módulos com import/export"
+  ],
+  "quiz": [
+    { "p": "Qual declaração NÃO permite reatribuir o valor?", "o": ["var", "let", "const", "function"], "c": 2, "e": "const impede reatribuição. Use const por padrão e let só quando o valor precisa mudar." },
+    { "p": "Qual o resultado de [1, 2, 3].map(n => n * 2)?", "o": ["[1, 2, 3]", "[2, 4, 6]", "12", "6"], "c": 1, "e": "map cria um NOVO array aplicando a função a cada item." },
+    { "p": "Qual método retorna só os itens que passam em um teste?", "o": ["map", "find", "filter", "forEach"], "c": 2, "e": "filter devolve um array com os itens aprovados. find devolve só o primeiro." },
+    { "p": "O que é 5 === \"5\"?", "o": ["true", "false", "Erro", "undefined"], "c": 1, "e": "=== compara valor E tipo. Número e string são tipos diferentes. Sempre use ===." },
+    { "p": "Dado const { nome } = usuario, o que acontece?", "o": ["Cria um objeto novo", "Extrai usuario.nome para a variável nome", "Apaga usuario.nome", "Dá erro"], "c": 1, "e": "Isso é desestruturação: atalho para const nome = usuario.nome." },
+    { "p": "O que [...a, 4] faz se a = [1, 2, 3]?", "o": ["Altera a", "Cria [1, 2, 3, 4] sem alterar a", "Cria [[1,2,3], 4]", "Erro"], "c": 1, "e": "O spread (...) espalha os itens num novo array. Em React você vai fazer isso o tempo todo para não alterar o estado original." }
+  ],
+  "projeto": {
+    "titulo": "Calculadora de gastos no terminal",
+    "subtitulo": "Lógica pura em JavaScript, rodando no Node.js",
+    "tags": ["Arrays", "Objetos", "map/filter/reduce", "Módulos", "Node.js"],
+    "pasta": "projetos/02-calculadora-gastos",
+    "requisitos": [
+      "Lista de gastos como array de objetos { descricao, valor, categoria, data }",
+      "Função que calcula o total gasto (reduce)",
+      "Função que filtra gastos por categoria (filter)",
+      "Função que agrupa o total por categoria",
+      "Função que encontra o maior gasto",
+      "Valores formatados em reais (R$ 1.234,56)",
+      "Funções em um arquivo gastos.js e uso em main.js com import/export",
+      "Relatório bonito no terminal com console.log / console.table"
+    ]
+  }
+}
