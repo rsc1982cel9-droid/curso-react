@@ -1,3 +1,39 @@
-{ "titulo": "React: fundamentos", "icone": "⚛️", "cor": "#61dafb",
+{
+  "titulo": "React: fundamentos",
+  "icone": "⚛️",
+  "cor": "#61dafb",
   "resumo": "Componentes, props, estado e eventos. Seus primeiros apps React com Vite e TypeScript.",
-  "projeto": { "titulo": "Jogo da memória" } }
+  "objetivos": [
+    "Criar um projeto React + TypeScript com Vite",
+    "Escrever componentes com JSX e configurá-los com props tipadas",
+    "Guardar e atualizar estado com useState",
+    "Desenhar listas com keys e mostrar coisas condicionalmente",
+    "Controlar formulários e atualizar arrays sem mutação",
+    "Estilizar com CSS Modules e organizar as pastas"
+  ],
+  "quiz": [
+    { "p": "Em JSX, qual atributo substitui o class do HTML?", "o": ["class", "className", "cssClass", "styleClass"], "c": 1, "e": "class é palavra reservada em JavaScript, então o JSX usa className." },
+    { "p": "Como um componente recebe dados do componente pai?", "o": ["Pelo estado", "Por props", "Pelo localStorage", "Por variáveis globais"], "c": 1, "e": "Props descem do pai para o filho, como parâmetros de uma função." },
+    { "p": "Por que lista.push(item) não atualiza a tela?", "o": ["push não existe em React", "O React só redesenha quando você chama a função set do estado com um valor novo", "Arrays não podem ser estado", "Precisa de um await"], "c": 1, "e": "Use setLista([...lista, item]): um array novo, passado para o set." },
+    { "p": "Qual a melhor key para itens de uma lista?", "o": ["O índice do map", "Math.random()", "Um id único e estável do próprio dado", "Não precisa de key"], "c": 2, "e": "Índices e valores aleatórios confundem o React ao remover ou reordenar itens." },
+    { "p": "O que há de errado em <button onClick={salvar()}>?", "o": ["Nada", "salvar é executada durante o render, não no clique", "Falta o await", "onClick deve ser minúsculo"], "c": 1, "e": "Passe a função (onClick={salvar}) ou uma arrow (onClick={() => salvar(id)})." },
+    { "p": "Uma lista filtrada que depende de outro estado deve ser:", "o": ["Um novo useState", "Calculada direto no corpo do componente", "Salva no localStorage", "Uma prop"], "c": 1, "e": "Se pode ser calculado a partir do estado, calcule. Estados duplicados ficam dessincronizados." }
+  ],
+  "projeto": {
+    "titulo": "Jogo da memória",
+    "subtitulo": "React + TypeScript: estado, eventos, listas e um pouco de lógica de jogo",
+    "tags": ["React", "TypeScript", "useState", "CSS Modules", "Vite"],
+    "pasta": "projetos/05-jogo-memoria",
+    "requisitos": [
+      "Baralho com 8 pares de emojis embaralhados a cada jogo",
+      "Clicar vira a carta (com animação CSS)",
+      "Duas cartas iguais ficam viradas; diferentes desviram após ~1s",
+      "Não permitir virar uma terceira carta enquanto duas estão em análise",
+      "Placar com jogadas e pares encontrados",
+      "Botão 'Novo jogo' que embaralha e zera tudo",
+      "Mensagem de vitória ao encontrar todos os pares",
+      "Componentes separados (Placar, Tabuleiro, Carta) com props tipadas",
+      "Layout responsivo (grid de cartas que cabe no celular)"
+    ]
+  }
+}
