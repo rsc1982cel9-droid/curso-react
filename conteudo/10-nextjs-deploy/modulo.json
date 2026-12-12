@@ -1,3 +1,41 @@
-{ "titulo": "Next.js e deploy", "icone": "🚀", "cor": "#f43f5e",
-  "resumo": "Server Components, Server Actions e publicação do seu app na internet.",
-  "projeto": { "titulo": "Projeto final publicado online" } }
+{
+  "titulo": "Next.js e deploy",
+  "icone": "🚀",
+  "cor": "#f43f5e",
+  "resumo": "App Router, Server Components, Server Actions, rotas de API e o seu projeto final publicado online.",
+  "objetivos": [
+    "Criar rotas, layouts e rotas dinâmicas com o App Router",
+    "Decidir o que é Server Component e o que é Client Component",
+    "Buscar dados direto no servidor e usar streaming com Suspense",
+    "Salvar dados com Server Actions validadas com Zod",
+    "Criar Route Handlers para clientes externos",
+    "Publicar o app na Vercel com o banco na nuvem"
+  ],
+  "quiz": [
+    { "p": "No App Router, qual arquivo vira a página da rota /sobre?", "o": ["src/pages/sobre.tsx", "src/app/sobre/page.tsx", "src/app/sobre.tsx", "src/routes/sobre/index.tsx"], "c": 1, "e": "Cada pasta dentro de app é um pedaço da URL, e page.tsx é a página." },
+    { "p": "Um componente usa useState e onClick. O que ele precisa?", "o": ["Ser async", "A diretiva \"use client\" no topo do arquivo", "A diretiva \"use server\"", "Ficar dentro de um Suspense"], "c": 1, "e": "Componentes são Server por padrão. Interatividade exige \"use client\"." },
+    { "p": "Com Cache Components ligado, o que fazer com um componente que lê o banco e o searchParams?", "o": ["Nada", "Colocá-lo dentro de um <Suspense>", "Marcá-lo com \"use client\"", "Trocar por useEffect"], "c": 1, "e": "Dados de cada requisição chegam por streaming dentro de um Suspense, e a casca estática é entregue na hora." },
+    { "p": "Depois de salvar no banco numa Server Action, como atualizar a página?", "o": ["window.location.reload()", "revalidatePath(\"/\")", "Chamar o useEffect de novo", "Não precisa fazer nada"], "c": 1, "e": "revalidatePath (ou refresh) faz o Next buscar os dados de novo e mandar a tela atualizada." },
+    { "p": "Por que validar com Zod dentro de uma Server Action?", "o": ["Porque o TypeScript não funciona no servidor", "Porque qualquer pessoa pode chamá-la com um POST, com qualquer dado", "Porque o Next exige", "Para ficar mais rápido"], "c": 1, "e": "Uma Server Action é um endpoint público. Nunca confie no que chega do navegador." },
+    { "p": "Uma SPA com React Router dá 404 ao recarregar /series/1 depois do deploy. A solução é:", "o": ["Trocar para Next.js", "Uma regra de rewrite que devolve o index.html para toda URL", "Usar HashRouter obrigatoriamente", "Mudar a porta"], "c": 1, "e": "O servidor precisa entregar o index.html e deixar o React Router resolver a rota (vercel.json ou _redirects)." }
+  ],
+  "projeto": {
+    "titulo": "Projeto final publicado online",
+    "subtitulo": "Finanças: controle de gastos com Next.js, Prisma e Server Actions, no ar na Vercel",
+    "tags": ["Next.js 16", "Server Components", "Server Actions", "Prisma", "Turso", "Tailwind", "Vercel"],
+    "pasta": "projetos/10-financas",
+    "requisitos": [
+      "Projeto criado com create-next-app (App Router, TypeScript, Tailwind)",
+      "Banco com Prisma: transações com descrição, valor em centavos, tipo, categoria e data",
+      "Página inicial como Server Component buscando os dados direto do banco",
+      "Navegação entre meses pela URL (?mes=AAAA-MM) com <Link>",
+      "Cartões de entradas, saídas e saldo, e gastos por categoria",
+      "Formulário com Server Action, validação Zod e erros embaixo de cada campo (useActionState)",
+      "Excluir transação com Server Action e estado de pendente",
+      "Suspense com esqueleto de carregamento, error.tsx e not-found.tsx",
+      "Route Handler GET /api/transacoes?mes= respondendo JSON (400 se o mês for inválido)",
+      "Acessível: labels, aria-invalid, foco visível e navegação por teclado",
+      "Publicado na Vercel com o banco no Turso e o link no README"
+    ]
+  }
+}
