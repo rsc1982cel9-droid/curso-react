@@ -1,0 +1,3 @@
+{ "titulo": "JavaScript no navegador", "icone": "🌐", "cor": "#22c55e",
+  "resumo": "Manipule a página com o DOM, reaja a eventos, salve dados e busque informações de APIs.",
+  "projeto": { "titulo": "Lista de tarefas + app de filmes" } }

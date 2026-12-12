@@ -1,0 +1,3 @@
+{ "titulo": "Full stack", "icone": "🔗", "cor": "#a855f7",
+  "resumo": "Conecte o React à sua API com TanStack Query, login no front-end e variáveis de ambiente.",
+  "projeto": { "titulo": "Gerenciador de tarefas full stack" } }

@@ -1,0 +1,3 @@
+{ "titulo": "JavaScript essencial", "icone": "🟨", "cor": "#eab308",
+  "resumo": "Variáveis, funções, arrays e objetos: a linguagem que vai rodar em todo o resto do curso.",
+  "projeto": { "titulo": "Calculadora de gastos no terminal" } }

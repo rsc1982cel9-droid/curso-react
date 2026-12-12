@@ -1,0 +1,11 @@
+# Changelog
+
+Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
+
+## [0.1.0] — 2026-12-12
+
+### Adicionado
+- Site do curso: trilha de módulos, aulas com destaque de código e botão copiar, playground ao vivo com console, exercícios com dica/solução, quiz e página de projeto com checklist.
+- Progresso salvo no navegador, tema claro/escuro e layout responsivo.
+- Gerador `npm run build` (Markdown → site) e servidor local `npm start`.
+- Módulo 00 — Preparando o ambiente: 6 aulas, quiz e projeto "Seu primeiro repositório".

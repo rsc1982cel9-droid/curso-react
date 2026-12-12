@@ -1,0 +1,3 @@
+{ "titulo": "HTML e CSS", "icone": "🎨", "cor": "#f97316",
+  "resumo": "Estruture páginas com HTML semântico e deixe tudo bonito e responsivo com CSS, Flexbox e Grid.",
+  "projeto": { "titulo": "Portfólio pessoal responsivo" } }

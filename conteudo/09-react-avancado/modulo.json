@@ -1,0 +1,3 @@
+{ "titulo": "React avançado", "icone": "🧪", "cor": "#ec4899",
+  "resumo": "Estado global, performance, padrões de componentes, acessibilidade e testes automatizados.",
+  "projeto": { "titulo": "Evoluir o full stack: estado global e testes" } }

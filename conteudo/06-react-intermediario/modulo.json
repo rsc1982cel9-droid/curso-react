@@ -1,0 +1,3 @@
+{ "titulo": "React intermediário", "icone": "🧭", "cor": "#06b6d4",
+  "resumo": "Efeitos, hooks próprios, Context, rotas e formulários validados.",
+  "projeto": { "titulo": "Catálogo de filmes com rotas e favoritos" } }

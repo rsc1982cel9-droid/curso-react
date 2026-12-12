@@ -1,0 +1,16 @@
+{
+  "name": "curso-react",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curso de React do zero ao avançado, com HTML, CSS, JavaScript, TypeScript e Node.js — focado em projetos.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/servir.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rsc1982cel9-droid/curso-react.git"
+  },
+  "license": "MIT"
+}

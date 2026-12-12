@@ -1,0 +1,3 @@
+{ "titulo": "TypeScript", "icone": "🔷", "cor": "#3b82f6",
+  "resumo": "Adicione tipos ao JavaScript para pegar erros antes de rodar e programar com autocompletar.",
+  "projeto": { "titulo": "Lista de tarefas tipada" } }

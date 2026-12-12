@@ -1,0 +1,34 @@
+{
+  "titulo": "Preparando o ambiente",
+  "icone": "🛠️",
+  "cor": "#f59e0b",
+  "resumo": "Instale e configure as ferramentas de um dev de verdade: VS Code, terminal, Node.js, Git e GitHub.",
+  "objetivos": [
+    "Usar o VS Code com as extensões certas",
+    "Navegar por pastas e rodar comandos no terminal",
+    "Executar JavaScript fora do navegador com Node.js",
+    "Versionar código com Git e publicar no GitHub",
+    "Inspecionar páginas com o DevTools do navegador"
+  ],
+  "quiz": [
+    { "p": "Para que serve o Node.js?", "o": ["Editar código com cores", "Rodar JavaScript fora do navegador", "Guardar o histórico do código", "Hospedar sites"], "c": 1, "e": "Node.js é um ambiente que executa JavaScript no seu computador (e em servidores), sem precisar de navegador." },
+    { "p": "Qual comando entra na pasta \"projetos\"?", "o": ["ls projetos", "mkdir projetos", "cd projetos", "code projetos"], "c": 2, "e": "cd = change directory. mkdir cria a pasta, ls lista o conteúdo, code abre no VS Code." },
+    { "p": "Qual a ordem certa para salvar uma alteração no Git?", "o": ["commit → add → push", "add → commit → push", "push → add → commit", "init → push → add"], "c": 1, "e": "Você prepara (add), registra (commit) e envia para o GitHub (push)." },
+    { "p": "Qual tecla abre o DevTools na maioria dos navegadores?", "o": ["F5", "F12", "Ctrl + S", "Alt + Tab"], "c": 1, "e": "F12 (ou Ctrl+Shift+I) abre as ferramentas de desenvolvedor." },
+    { "p": "Git e GitHub são a mesma coisa?", "o": ["Sim, são nomes diferentes da mesma ferramenta", "Não: Git controla versões no seu PC, GitHub hospeda os repositórios online", "Não: GitHub é um editor de código", "Sim, mas o GitHub é pago"], "c": 1, "e": "Git é o programa de controle de versões. GitHub é um site que guarda repositórios Git na nuvem." }
+  ],
+  "projeto": {
+    "titulo": "Seu primeiro repositório",
+    "subtitulo": "Crie, versione e publique um projeto no GitHub",
+    "tags": ["Git", "GitHub", "Node.js", "Terminal"],
+    "pasta": "projetos/00-primeiro-repositorio",
+    "requisitos": [
+      "Criar a pasta meus-estudos-react pelo terminal",
+      "Criar um README.md com seu nome e seus objetivos no curso",
+      "Criar ola.js que mostra uma mensagem no terminal e rodar com node",
+      "Fazer pelo menos 2 commits com mensagens claras",
+      "Criar o repositório no GitHub e enviar com git push",
+      "Abrir o repositório no navegador e ver seus arquivos lá"
+    ]
+  }
+}

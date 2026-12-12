@@ -1,0 +1,3 @@
+{ "titulo": "React: fundamentos", "icone": "⚛️", "cor": "#61dafb",
+  "resumo": "Componentes, props, estado e eventos. Seus primeiros apps React com Vite e TypeScript.",
+  "projeto": { "titulo": "Jogo da memória" } }
