@@ -2,6 +2,12 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.3.0] — 2026-12-12
+
+### Adicionado
+- Módulo 02 — JavaScript essencial: 6 aulas (variáveis, controle de fluxo, funções, arrays, objetos, módulos), quiz.
+- Projeto 02 — Calculadora de gastos no terminal: código inicial e solução.
+
 ## [0.2.0] — 2026-12-12
 
 ### Adicionado
