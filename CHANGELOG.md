@@ -2,6 +2,12 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.7.0] — 2026-12-12
+
+### Adicionado
+- Módulo 06 — React intermediário: 5 aulas (useEffect e fetch, hooks próprios e useRef, Context, React Router, React Hook Form + Zod), quiz.
+- Projeto 06 — Maratona: catálogo de séries com rotas, favoritos globais, busca na URL e avaliações validadas (solução com Tailwind).
+
 ## [0.6.0] — 2026-12-12
 
 ### Adicionado
