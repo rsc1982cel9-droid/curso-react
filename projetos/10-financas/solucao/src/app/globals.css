@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --fundo: #f6f7fb;
+  --cartao: #ffffff;
+  --texto: #172033;
+  --suave: #64748b;
+  --borda: #e2e8f0;
+  --destaque: #6366f1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #0b1020;
+    --cartao: #131a2e;
+    --texto: #e2e8f0;
+    --suave: #94a3b8;
+    --borda: #26304a;
+  }
+}
+
+@theme inline {
+  --color-fundo: var(--fundo);
+  --color-cartao: var(--cartao);
+  --color-texto: var(--texto);
+  --color-suave: var(--suave);
+  --color-borda: var(--borda);
+  --color-destaque: var(--destaque);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+@utility campo {
+  margin-top: 0.25rem;
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid var(--borda);
+  background: var(--fundo);
+  padding: 0.5rem 0.75rem;
+  outline: none;
+
+  &:focus {
+    border-color: var(--destaque);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--destaque) 25%, transparent);
+  }
+
+  &[aria-invalid="true"] {
+    border-color: #f43f5e;
+  }
+}

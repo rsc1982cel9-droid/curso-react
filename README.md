@@ -11,14 +11,14 @@ Curso prático, em português, que vai do primeiro HTML até um app full stack p
 | 00 | 🛠️ Preparando o ambiente | Seu primeiro repositório |
 | 01 | 🎨 HTML e CSS | Portfólio pessoal responsivo |
 | 02 | 🟨 JavaScript essencial | Calculadora de gastos no terminal |
-| 03 | 🌐 JavaScript no navegador | Lista de tarefas + app de filmes |
+| 03 | 🌐 JavaScript no navegador | Lista de tarefas + busca de séries |
 | 04 | 🔷 TypeScript | Lista de tarefas tipada |
 | 05 | ⚛️ React: fundamentos | Jogo da memória |
-| 06 | 🧭 React intermediário | Catálogo de filmes com rotas e favoritos |
+| 06 | 🧭 React intermediário | Catálogo de séries com rotas e favoritos |
 | 07 | 🟩 Node.js e APIs | API de tarefas com autenticação |
 | 08 | 🔗 Full stack | Gerenciador de tarefas full stack |
 | 09 | 🧪 React avançado | Estado global, performance e testes |
-| 10 | 🚀 Next.js e deploy | Projeto final publicado online |
+| 10 | 🚀 Next.js e deploy | Finanças: projeto final publicado online |
 
 O andamento de cada versão está no [CHANGELOG](CHANGELOG.md).
 

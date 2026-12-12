@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Transacao {
+  id        Int      @id @default(autoincrement())
+  descricao String
+  valor     Int // em centavos: R$ 12,50 = 1250
+  tipo      String // "entrada" ou "saida"
+  categoria String
+  data      DateTime
+  criadaEm  DateTime @default(now())
+}

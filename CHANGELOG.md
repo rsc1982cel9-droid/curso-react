@@ -2,6 +2,14 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [1.0.0] — 2026-12-12
+
+Curso completo: 11 módulos, 64 aulas e 11 projetos.
+
+### Adicionado
+- Módulo 10 — Next.js e deploy: 6 aulas (App Router, Server e Client Components, dados e streaming com Cache Components, Server Actions, Route Handlers e Proxy, deploy na Vercel com Turso), quiz.
+- Projeto 10 — Finanças: controle financeiro com Next.js 16, Prisma 7 (libSQL), Server Actions, Zod e Tailwind, pronto para publicar na Vercel.
+
 ## [0.10.0] — 2026-12-12
 
 ### Adicionado
