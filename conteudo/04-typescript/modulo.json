@@ -1,3 +1,37 @@
-{ "titulo": "TypeScript", "icone": "🔷", "cor": "#3b82f6",
+{
+  "titulo": "TypeScript",
+  "icone": "🔷",
+  "cor": "#3b82f6",
   "resumo": "Adicione tipos ao JavaScript para pegar erros antes de rodar e programar com autocompletar.",
-  "projeto": { "titulo": "Lista de tarefas tipada" } }
+  "objetivos": [
+    "Entender o que o TypeScript resolve e rodar código .ts",
+    "Tipar variáveis, funções, arrays e objetos",
+    "Usar type, interface, union types e narrowing",
+    "Usar generics e os tipos utilitários mais comuns",
+    "Criar um projeto Vite + TypeScript e tipar o DOM"
+  ],
+  "quiz": [
+    { "p": "Quando o TypeScript encontra erros de tipo?", "o": ["Só quando o usuário usa o site", "Enquanto você escreve/compila, antes de rodar", "Nunca, é só documentação", "Apenas no servidor"], "c": 1, "e": "Essa é a vantagem: o erro aparece no editor, não na mão do usuário." },
+    { "p": "Qual a melhor forma de declarar const idade = 30 em TS?", "o": ["const idade: number = 30", "const idade = 30", "const idade: any = 30", "Ambas A e B são corretas, mas B é preferida (inferência)"], "c": 3, "e": "O TS infere number sozinho. Anote tipos quando a inferência não for suficiente (parâmetros, retorno de APIs…)." },
+    { "p": "O que significa nome?: string em um tipo?", "o": ["nome é obrigatório", "nome é opcional (string ou undefined)", "nome pode ser qualquer coisa", "nome é readonly"], "c": 1, "e": "O ? torna a propriedade opcional." },
+    { "p": "type Status = \"pendente\" | \"feita\" permite:", "o": ["Qualquer string", "Apenas os valores \"pendente\" ou \"feita\"", "Um array de strings", "Um booleano"], "c": 1, "e": "Isso é um union de literais: o TS recusa qualquer outro valor e ainda autocompleta." },
+    { "p": "Para que serve Partial<Tarefa>?", "o": ["Remove Tarefa", "Torna todas as propriedades de Tarefa opcionais", "Torna tudo readonly", "Cria um array de Tarefa"], "c": 1, "e": "Muito útil para funções de atualização: atualizar(id, { texto: \"novo\" })." },
+    { "p": "Por que usar document.querySelector<HTMLInputElement>(\"#campo\")?", "o": ["Fica mais rápido", "Para o TS saber que é um input e liberar .value", "É obrigatório no HTML", "Para criar o elemento"], "c": 1, "e": "Sem isso o TS só sabe que é um Element genérico, que não tem .value." }
+  ],
+  "projeto": {
+    "titulo": "Lista de tarefas tipada (Vite + TS)",
+    "subtitulo": "O app do módulo 03, agora com tipos e ferramentas profissionais",
+    "tags": ["TypeScript", "Vite", "Tipos", "DOM tipado", "Módulos"],
+    "pasta": "projetos/04-tarefas-ts",
+    "requisitos": [
+      "Projeto criado com Vite (template vanilla-ts) e tsconfig com strict ligado",
+      "type Tarefa e type Filtro definidos em src/tipos.ts",
+      "Lógica (adicionar, alternar, remover, filtrar) em src/tarefas.ts, com funções puras tipadas",
+      "Persistência em src/armazenamento.ts com função genérica carregar<T>(chave, padrao)",
+      "Elementos do DOM tipados (HTMLInputElement, HTMLUListElement...)",
+      "Nenhum any no código",
+      "npm run build roda sem erros de tipo",
+      "Mesmas funcionalidades do projeto 03 (filtros, contador, limpar feitas)"
+    ]
+  }
+}
