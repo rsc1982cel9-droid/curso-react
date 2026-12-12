@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minhas tarefas (TS)</title>
+</head>
+<body>
+  <main class="app">
+    <h1>✅ Minhas tarefas <small>TS</small></h1>
+
+    <form id="form" class="form">
+      <input id="campo" type="text" placeholder="O que precisa ser feito?" autocomplete="off" aria-label="Nova tarefa" />
+      <button type="submit" aria-label="Adicionar">+</button>
+    </form>
+
+    <ul id="lista" class="lista"></ul>
+    <p id="vazio" class="vazio" hidden>Nada por aqui. Adicione sua primeira tarefa! 🎉</p>
+
+    <footer class="rodape">
+      <span id="contador">0 pendentes</span>
+      <div class="filtros" id="filtros">
+        <button data-filtro="todas" class="ativo">Todas</button>
+        <button data-filtro="pendentes">Pendentes</button>
+        <button data-filtro="feitas">Feitas</button>
+      </div>
+      <button id="limpar" class="limpar">Limpar feitas</button>
+    </footer>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

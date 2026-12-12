@@ -2,6 +2,12 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.5.0] — 2026-12-12
+
+### Adicionado
+- Módulo 04 — TypeScript: 6 aulas (por que TS, tipos básicos, objetos, union e narrowing, generics e utilitários, Vite + DOM tipado), quiz.
+- Projeto 04 — Lista de tarefas tipada com Vite (início e solução com edição).
+
 ## [0.4.0] — 2026-12-12
 
 ### Adicionado
