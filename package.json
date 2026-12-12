@@ -1,6 +1,6 @@
 {
   "name": "curso-react",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "description": "Curso de React do zero ao avançado, com HTML, CSS, JavaScript, TypeScript e Node.js — focado em projetos.",
   "type": "module",

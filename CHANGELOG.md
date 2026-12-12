@@ -2,6 +2,12 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.8.0] — 2026-12-12
+
+### Adicionado
+- Módulo 07 — Node.js e APIs: 6 aulas (Node e npm, HTTP e Express, validação e middlewares, Prisma + SQLite, autenticação com bcrypt e JWT, CORS e estrutura), quiz.
+- Projeto 07 — API de tarefas com autenticação (Express 5, TypeScript, Zod, Prisma 7, JWT).
+
 ## [0.7.0] — 2026-12-12
 
 ### Adicionado

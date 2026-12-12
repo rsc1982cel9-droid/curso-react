@@ -1,0 +1,48 @@
+### Teste a API pelo VS Code com a extensão "REST Client" (clique em "Send Request")
+@url = http://localhost:3333
+@token = COLE_AQUI_O_TOKEN_DO_LOGIN
+
+### Status
+GET {{url}}/
+
+### Cadastro
+POST {{url}}/auth/cadastro
+Content-Type: application/json
+
+{ "nome": "Ana", "email": "ana@teste.com", "senha": "123456" }
+
+### Login (copie o token da resposta para a variável @token acima)
+POST {{url}}/auth/login
+Content-Type: application/json
+
+{ "email": "ana@teste.com", "senha": "123456" }
+
+### Quem sou eu
+GET {{url}}/auth/eu
+Authorization: Bearer {{token}}
+
+### Listar tarefas (status: todas | pendentes | feitas)
+GET {{url}}/tarefas?status=todas
+Authorization: Bearer {{token}}
+
+### Criar tarefa
+POST {{url}}/tarefas
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "texto": "Estudar Express" }
+
+### Marcar como feita
+PATCH {{url}}/tarefas/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "feita": true }
+
+### Excluir
+DELETE {{url}}/tarefas/1
+Authorization: Bearer {{token}}
+
+### Limpar feitas
+DELETE {{url}}/tarefas?status=feitas
+Authorization: Bearer {{token}}
