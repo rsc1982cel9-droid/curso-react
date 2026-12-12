@@ -1,3 +1,39 @@
-{ "titulo": "Full stack", "icone": "🔗", "cor": "#a855f7",
+{
+  "titulo": "Full stack",
+  "icone": "🔗",
+  "cor": "#a855f7",
   "resumo": "Conecte o React à sua API com TanStack Query, login no front-end e variáveis de ambiente.",
-  "projeto": { "titulo": "Gerenciador de tarefas full stack" } }
+  "objetivos": [
+    "Rodar front e back juntos e configurar o endereço da API com variáveis VITE_",
+    "Centralizar as chamadas HTTP em um cliente tipado",
+    "Buscar e alterar dados com useQuery e useMutation",
+    "Implementar login, logout e rotas protegidas no React",
+    "Fazer atualizações otimistas e tratar todos os estados da tela"
+  ],
+  "quiz": [
+    { "p": "Qual variável o front criado com Vite consegue ler?", "o": ["API_URL", "VITE_API_URL", "REACT_API_URL", "process.env.API_URL"], "c": 1, "e": "Só as que começam com VITE_ chegam ao código do navegador — via import.meta.env." },
+    { "p": "Para que serve a queryKey no useQuery?", "o": ["É a URL da API", "Identifica o dado no cache (e refaz a busca quando muda)", "É o token de login", "Define o tempo de cache"], "c": 1, "e": "Componentes com a mesma chave compartilham o mesmo dado e a mesma requisição." },
+    { "p": "Depois de criar uma tarefa com useMutation, como atualizar a lista?", "o": ["Recarregar a página", "queryClient.invalidateQueries({ queryKey: [\"tarefas\"] })", "Chamar o useQuery de novo", "Não precisa"], "c": 1, "e": "Invalidar marca o dado como velho e o TanStack Query busca de novo (ou use setQueryData)." },
+    { "p": "O que é uma atualização otimista?", "o": ["Chamar a API duas vezes", "Mudar a tela antes da resposta da API e desfazer se falhar", "Guardar dados no localStorage", "Usar cache infinito"], "c": 1, "e": "Deixa o app instantâneo em ações simples como marcar ou favoritar." },
+    { "p": "Por que limpar o cache do TanStack Query ao sair?", "o": ["Para economizar memória", "Para o próximo usuário não ver dados do anterior", "É obrigatório", "Para o logout funcionar"], "c": 1, "e": "O cache guarda as tarefas do usuário anterior — queryClient.clear() resolve." }
+  ],
+  "projeto": {
+    "titulo": "Gerenciador de tarefas full stack",
+    "subtitulo": "O front React consumindo a sua API do módulo 07, com login",
+    "tags": ["React", "TanStack Query", "React Router", "Zod", "Express", "JWT"],
+    "pasta": "projetos/08-full-stack",
+    "requisitos": [
+      "Front em React + TS consumindo a API do módulo 07",
+      "Endereço da API em VITE_API_URL (.env + .env.example)",
+      "Cliente HTTP único que envia o token e converte erros em ErroApi",
+      "Telas de login e cadastro com React Hook Form + Zod",
+      "Erros de validação da API exibidos embaixo do campo certo",
+      "Rota protegida: sem login, vai para /login e volta depois de entrar",
+      "Ao reabrir o app, o login continua (token validado em /auth/eu)",
+      "Listar, criar, marcar, excluir e limpar feitas com TanStack Query",
+      "Marcar e excluir com atualização otimista",
+      "Estados de carregando (skeleton), vazio e erro com 'tentar de novo'",
+      "Botão Sair que limpa token e cache"
+    ]
+  }
+}
