@@ -2,6 +2,13 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.4.0] — 2026-12-12
+
+### Adicionado
+- Módulo 03 — JavaScript no navegador: 6 aulas (DOM, eventos, renderizar listas, localStorage, async/await, fetch), quiz e desafio Pokédex.
+- Projeto 03 — Lista de tarefas com DOM e localStorage (início e solução).
+- Desafio extra — Busca de séries com favoritos (API TVMaze).
+
 ## [0.3.0] — 2026-12-12
 
 ### Adicionado
