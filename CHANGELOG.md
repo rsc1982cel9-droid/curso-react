@@ -2,6 +2,12 @@
 
 Todas as versões do curso. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.9.0] — 2026-12-12
+
+### Adicionado
+- Módulo 08 — Full stack: 4 aulas (cliente HTTP e variáveis VITE_, TanStack Query, login e rotas protegidas, atualização otimista e UX), quiz.
+- Projeto 08 — Gerenciador de tarefas full stack: front React consumindo a API do módulo 07.
+
 ## [0.8.0] — 2026-12-12
 
 ### Adicionado
