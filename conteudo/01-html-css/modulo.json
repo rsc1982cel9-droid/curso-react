@@ -1,3 +1,39 @@
-{ "titulo": "HTML e CSS", "icone": "🎨", "cor": "#f97316",
+{
+  "titulo": "HTML e CSS",
+  "icone": "🎨",
+  "cor": "#f97316",
   "resumo": "Estruture páginas com HTML semântico e deixe tudo bonito e responsivo com CSS, Flexbox e Grid.",
-  "projeto": { "titulo": "Portfólio pessoal responsivo" } }
+  "objetivos": [
+    "Escrever a estrutura de uma página do zero",
+    "Usar tags semânticas, listas, links, imagens e formulários",
+    "Estilizar com seletores, cores, fontes e o box model",
+    "Montar layouts com Flexbox e Grid",
+    "Deixar qualquer página responsiva (celular e desktop)"
+  ],
+  "quiz": [
+    { "p": "Qual tag representa o conteúdo principal e único da página?", "o": ["<section>", "<main>", "<div>", "<body>"], "c": 1, "e": "<main> marca o conteúdo principal. Deve existir só um por página." },
+    { "p": "Para ligar um <label> a um <input>, você usa:", "o": ["label name= igual ao input name=", "label for= igual ao id= do input", "Colocar os dois na mesma linha", "label class= igual ao input class="], "c": 1, "e": "O for do label aponta para o id do input. Clicar no texto foca o campo e ajuda leitores de tela." },
+    { "p": "No box model, o espaço ENTRE a borda e o conteúdo é o:", "o": ["margin", "padding", "outline", "gap"], "c": 1, "e": "padding fica dentro da borda; margin fica fora." },
+    { "p": "Qual propriedade centraliza itens no eixo principal de um flex container?", "o": ["align-items", "justify-content", "text-align", "place-self"], "c": 1, "e": "justify-content atua no eixo principal (linha, por padrão). align-items atua no eixo cruzado." },
+    { "p": "O que faz grid-template-columns: repeat(3, 1fr)?", "o": ["3 linhas de mesma altura", "3 colunas de mesma largura", "Repete o elemento 3 vezes", "Cria 1 coluna com 3 frações"], "c": 1, "e": "fr é uma fração do espaço livre: 3 colunas iguais." },
+    { "p": "Em mobile-first, a media query mais comum é:", "o": ["@media (max-width: 768px)", "@media (min-width: 768px)", "@media print", "@media (orientation: portrait)"], "c": 1, "e": "Você escreve o CSS para celular e usa min-width para acrescentar regras em telas maiores." }
+  ],
+  "projeto": {
+    "titulo": "Portfólio pessoal responsivo",
+    "subtitulo": "Sua primeira página completa, do HTML ao layout responsivo",
+    "tags": ["HTML semântico", "CSS", "Flexbox", "Grid", "Responsivo"],
+    "pasta": "projetos/01-portfolio",
+    "requisitos": [
+      "Cabeçalho com seu nome e menu de navegação (links para as seções)",
+      "Seção 'Sobre' com foto redonda e um parágrafo",
+      "Seção 'Habilidades' com etiquetas (tags) usando Flexbox com quebra de linha",
+      "Seção 'Projetos' com pelo menos 3 cards usando Grid",
+      "Seção 'Contato' com formulário (nome, e-mail, mensagem) e labels",
+      "Rodapé com links para GitHub e LinkedIn",
+      "Cores e fontes definidas em variáveis CSS (:root)",
+      "Layout de 1 coluna no celular e várias no desktop (media query)",
+      "Efeito hover nos links e cards",
+      "Publicar no GitHub Pages"
+    ]
+  }
+}
